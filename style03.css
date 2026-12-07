@@ -1,0 +1,119 @@
+@import url("style02.css");
+
+/* ===== CRITÉRIOS DA ETAPA 3 ===== */
+.criteria {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin: 18px 0 22px;
+}
+
+.criterion {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-height: 52px;
+  padding: 12px 14px;
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: border-color 0.2s, background 0.2s;
+}
+
+.criterion:hover { border-color: var(--blue); }
+.criterion input { position: absolute; opacity: 0; pointer-events: none; }
+
+.checkbox {
+  flex: 0 0 20px;
+  width: 20px;
+  height: 20px;
+  border: 1.5px solid var(--white);
+  border-radius: 5px;
+  display: grid;
+  place-items: center;
+}
+
+.checkbox::after {
+  content: "";
+  width: 10px;
+  height: 6px;
+  border-left: 2px solid var(--white);
+  border-bottom: 2px solid var(--white);
+  transform: rotate(-45deg) scale(0);
+  transition: transform 0.15s;
+}
+
+.criterion:has(input:checked) {
+  border-color: var(--blue);
+  background: rgba(33, 128, 255, 0.12);
+}
+
+.criterion input:checked + .checkbox {
+  background: var(--blue);
+  border-color: var(--blue);
+}
+
+.criterion input:checked + .checkbox::after {
+  transform: rotate(-45deg) scale(1);
+}
+
+.criterion:has(input:focus-visible) {
+  outline: 2px solid var(--blue);
+  outline-offset: 3px;
+}
+.footer {
+  border-top: 1px solid rgba(33, 128, 255, 0.08);
+}
+
+.footer-grid {
+  grid-template-columns: 1fr 180px 310px;
+}
+
+.social {
+  align-items: center;
+}
+
+.social a {
+  display: grid;
+  width: 30px;
+  height: 30px;
+  place-items: center;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+@media (max-width: 1100px) {
+  .success-card { padding: 48px 36px; }
+}
+
+@media (max-width: 700px) {
+  .success-main {
+    min-height: auto;
+    padding-top: 40px;
+    padding-bottom: 60px;
+  }
+
+  .success-card {
+    padding: 34px 20px;
+    border-radius: 14px;
+  }
+
+  .success-card h1 { font-size: 25px; }
+  .success-card > p { font-size: 15px; }
+
+  .email-card {
+    margin-top: 24px;
+    padding: 28px 18px;
+  }
+
+  .email-card h2 { font-size: 21px; }
+  .email-card p { font-size: 14px; }
+  .restart-button { min-width: 220px; }
+  .footer-grid { grid-template-columns: 1fr; }
+}
