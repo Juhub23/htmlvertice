@@ -3,22 +3,22 @@
 ================================ */
 @font-face {
     font-family: "Poppins-bold";
-    src: url(./fonte/Poppins-Bold.ttf);
+    src: url("./Poppins-Bold.ttf") format("truetype");
 }
 
 @font-face {
     font-family: "Poppins-extra.bold";
-    src: url(./fonte/Poppins-ExtraBold.ttf);
+    src: url("./Poppins-ExtraBold.ttf") format("truetype");
 }
 
 @font-face {
     font-family: "Poppins-regular";
-    src: url(./fonte/Poppins-Regular.ttf);
+    src: url("./Poppins-Regular.ttf") format("truetype");
 }
 
 @font-face {
     font-family: "Poppins-semi.bold";
-    src: url(./fonte/Poppins-SemiBold.ttf);
+    src: url("./Poppins-SemiBold.ttf") format("truetype");
 }
 
 /* ================================
@@ -62,12 +62,12 @@ main {
     z-index: 10;
     top: 0;
     left: 50%;
-    width: min(84vw, 1776px);
-    height: clamp(120px, 8.5vw, 155px);
+    width: min(87vw, 1776px);
+    height: clamp(100px, 13.85vw, 266px);
     transform: translateX(-50%);
     display: flex;
     align-items: center;
-    gap: clamp(30px, 2.7vw, 52px) ;
+    gap: clamp(30px, 2.7vw, 52px);
 }
 
 .logo {
@@ -77,14 +77,14 @@ main {
 }
 
 .logo img {
-    width: clamp(160px, 15vw, 192px);
+    width: clamp(112px, 12vw, 230px);
     height: auto;
 }
 
 .menu {
     display: flex;
     align-items: center;
-    gap: 150px;
+    gap: clamp(12px, 2.08vw, 40px);
 }
 
 .menu a {
@@ -92,7 +92,7 @@ main {
     color: var(--branco);
     text-decoration: none;
     font-family: "Poppins-regular", sans-serif;
-    font-size: clamp(30px, 1.2vw, 23px);
+    font-size: clamp(16px, 1.72vw, 34px);
     white-space: nowrap;
     transition: color 0.25s ease;
 }
@@ -119,16 +119,16 @@ main {
 }
 
 .botao {
-    min-height: clamp(48px, 3.05vw, 58px);
+    min-height: clamp(40px, 4.2vw, 81px);
     display: inline-flex;
     align-items: center;
     justify-content: center;
     border-radius: 999px;
-    padding: 0 clamp(18px, 1.35vw, 26px);
+    padding: 0 clamp(12px, 1.3vw, 25px);
     color: var(--branco);
     text-decoration: none;
     font-family: "Poppins-semi.bold", sans-serif;
-    font-size: clamp(20px, 0.95vw, 18px);
+    font-size: clamp(12px, 1.25vw, 24px);
     font-weight: 700;
 }
 
@@ -154,8 +154,10 @@ main {
 }
 
 .botao-contato {
-    min-width: clamp(145px, 10.7vw, 205px);
-    margin-left: clamp(10px, 1.8vw, 34px);
+    min-width: clamp(110px, 14.75vw, 283px);
+    min-height: clamp(40px, 4.7vw, 90px);
+    margin-left: clamp(8px, 3.55vw, 68px);
+    font-size: clamp(12px, 1.45vw, 28px);
 }
 
 /* ================================
@@ -165,28 +167,28 @@ main {
     position: relative;
     width: 100%;
     max-width: none;
-    aspect-ratio: 16 / 9;
-    height: auto;
+    aspect-ratio: auto;
+    height: calc(50vw + 140px);
     min-height: 0;
     margin: 0;
     background-image: url("./img/Bannersite.png");
     background-repeat: no-repeat;
-    background-size: 103.5% 103.5%;
+    background-size: 100% auto;
     background-position: center top;
 }
 
 .conteudo-banner {
     position: absolute;
     z-index: 2;
-    top: 22.04%;
-    left: calc((100% - min(84vw, 1776px)) / 2);
-    width: clamp(430px, 30.2vw, 580px);
+    top: calc(37% - 52px);
+    left: 6.3vw;
+    width: clamp(280px, 40vw, 768px);
 }
 
 .conteudo-banner h1 {
     color: var(--branco);
     font-family: "Poppins-extra.bold", sans-serif;
-    font-size: clamp(58px, 4.9vw, 94px);
+    font-size: clamp(48px, 6.9vw, 132px);
     line-height: 0.93;
     letter-spacing: clamp(-3px, -0.21vw, -2px);
 }
@@ -196,26 +198,26 @@ main {
 }
 
 .conteudo-banner p {
-    width: clamp(420px, 26.6vw, 510px);
-    margin-top: clamp(24px, 3.9vh, 42px);
+    width: clamp(260px, 32vw, 614px);
+    margin-top: clamp(12px, 3.2vw, 61px);
     color: #C8CEDD;
     font-family: "Poppins-regular", sans-serif;
-    font-size: clamp(24px, 0.94vw, 18px);
+    font-size: clamp(12px, 1.3vw, 25px);
     line-height: 1.55;
 }
 
 .acoes {
     display: flex;
-    gap: clamp(12px, 1.05vw, 20px);
-    margin-top: clamp(30px, 6.2vh, 67px);
+    gap: clamp(8px, 2vw, 38px);
+    margin-top: clamp(24px, 4vw, 77px);
 }
 
 .acoes .botao-laranja {
-    min-width: clamp(210px, 13.55vw, 260px);
+    min-width: clamp(150px, 18.1vw, 348px);
 }
 
 .botao-contorno {
-    min-width: clamp(210px, 12.7vw, 244px);
+    min-width: clamp(150px, 15.4vw, 296px);
     border: 1px solid rgba(255, 255, 255, 0.11);
     background: rgba(5, 20, 48, 0.25);
 }
@@ -428,26 +430,53 @@ main {
 }
 
 .card-podcast {
+    position: relative;
     display: block;
     width: 100%;
     aspect-ratio: 805 / 453;
     overflow: hidden;
+    border: 0;
     border-radius: 24px;
-    text-decoration: none;
     box-shadow: 0 18px 42px rgba(0, 0, 0, 0.12);
-    transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
 
-.card-podcast:hover {
-    transform: translateY(-6px);
-    box-shadow: 0 24px 52px rgba(0, 0, 0, 0.22);
-}
-
-.podcast-imagem {
+.podcast-capa,
+.podcast-video {
+    position: absolute;
+    inset: 0;
+    display: block;
     width: 100%;
     height: 100%;
+}
+
+.podcast-capa {
+    padding: 0;
+    border: 0;
+    background: transparent;
+    cursor: pointer;
+}
+
+.podcast-capa img {
     display: block;
-    object-fit: fill;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.podcast-play {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 0;
+    height: 0;
+    border-top: 14px solid transparent;
+    border-bottom: 14px solid transparent;
+    border-left: 22px solid #071528;
+    transform: translate(-50%, -50%);
+}
+
+.podcast-video {
+    border: 0;
 }
 
 /* ================================
@@ -883,6 +912,7 @@ main {
 
     .conteudo-banner h1 {
         font-size: 58px;
+        line-height: 0.93;
     }
 
     .conteudo-banner p {

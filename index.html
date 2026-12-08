@@ -14,7 +14,7 @@
         <!-- CABEÇALHO: logo, navegação e botão de contato -->
         <header class="topo espaco_lateral">
             <a class="logo" href="#" aria-label="Vértice - início">
-                <img src="./img/logosite.svg" alt="Vértice">
+                <img src="./img/Logo.svg" alt="Vértice">
             </a>
 
             <nav id="menu" class="menu" aria-label="Menu principal">
@@ -52,7 +52,7 @@
                     Criamos estratégias criativas e escolhemos os criadores ideais para cada marca. <strong>Desenvolvemos campanhas e conteúdos que vão além da divulgação.</strong> Nosso objetivo é gerar identificação, confiança e conexões autênticas entre marcas e públicos.
                 </p>
 
-                <img src="./img/quemsomossite.png" alt="Equipe reunida em uma mesa">
+                <img src="./img/equipe no escritório 2.png" alt="Equipe reunida em uma mesa">
             </div>
         </section>
 
@@ -69,17 +69,17 @@
 
             <div class="cards-solucoes">
                 <article class="card-solucao">
-                    <img src="./img/dadossite.svg" alt="Dados">
+                    <img src="./img/dados.svg" alt="Dados">
                     <a class="card-botao" href="#contato">Saiba mais <span>→</span></a>
                 </article>
 
                 <article class="card-solucao">
-                    <img src="./img/inovacaosite.svg" alt="Inovação e estratégia">
+                    <img src="./img/inovacao.svg" alt="Inovação e estratégia">
                     <a class="card-botao" href="#contato">Saiba mais <span>→</span></a>
                 </article>
 
                 <article class="card-solucao">
-                    <img src="./img/creatorsite.svg" alt="Creators">
+                    <img src="./img/creators.svg" alt="Creators">
                     <a class="card-botao" href="#contato">Saiba mais <span>→</span></a>
                 </article>
             </div>
@@ -104,9 +104,12 @@
                 </p>
             </div>
 
-            <a class="card-podcast" href="https://www.youtube.com/@V%C3%A9rticeInflu%C3%AAncia" target="_blank" rel="noopener noreferrer" aria-label="Acessar o canal Vértice Influência no YouTube">
-                <img class="podcast-imagem" src="./img/youtubesite2.svg" alt="Podcast com Vértice">
-            </a>
+            <div class="card-podcast">
+                <button class="podcast-capa" type="button" aria-label="Reproduzir podcast da Vértice">
+                    <img src="./img/podcast.png" alt="">
+                    <span class="podcast-play" aria-hidden="true"></span>
+                </button>
+            </div>
         </section>
 
         <!-- TESTE DE CONHECIMENTO: chamada para a seção prática -->
@@ -124,7 +127,7 @@
         <!-- SIMULAÇÃO: cartão de vídeo e chamada para acessar -->
         <section class="simulacao espaco_lateral" id="simulacao">
             <div class="card-simulacao" role="img" aria-label="Prévia da experiência de simulação">
-                <img class="imagem-simulacao" src="./img/bannergamificaçaosite.png" alt="Ganhe conhecimento sobre influência - Acesse agora">
+                <img class="imagem-simulacao" src="./img/bannergamificaçaosite.png" alt="Ganhe conhecimento sobre influência - Acesse agora">
             </div>
 
             <div class="acoes-simulacao">
@@ -295,6 +298,21 @@
 
         <p class="footer-copy">©2026 Vértice influência - Todos os direitos reservados.</p>
     </footer>
+
+    <script>
+        document.querySelectorAll(".podcast-capa").forEach((button) => {
+            button.addEventListener("click", () => {
+                const player = document.createElement("iframe");
+                player.className = "podcast-video";
+                player.src = "https://www.youtube-nocookie.com/embed/07hbmRo_SdY?autoplay=1";
+                player.title = "Podcast da Vértice no YouTube";
+                player.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+                player.referrerPolicy = "strict-origin-when-cross-origin";
+                player.allowFullscreen = true;
+                button.replaceWith(player);
+            });
+        });
+    </script>
 </body>
 
 </html>
